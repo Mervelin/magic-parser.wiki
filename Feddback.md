@@ -1,9 +1,10 @@
-Feedback
+# Feedback
 
 Room for Improvement:
 - README is very basic, would have been good to see more detail here.
 - Naming of arguments and methods could have been clearer to improve readability
 - Duplicated file names
+
 Bad:
 - 47 rubocop offences
 - No shebang
@@ -21,6 +22,7 @@ Could be better:
 - Naming could have been better for some parameters etc.
 - Some RSpec was good, but parts of it got a little confusing. Using multiple describe blocks wrapped within a single context
 - Only tested happy path and tests were fairly shallow.
+
 Bad:
 - No grouped Gemfile - only used. Rspec - no reference to Ruby version.
 - Rubocop did have 47 offenses.
